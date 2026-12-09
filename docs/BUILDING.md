@@ -21,6 +21,6 @@ The Android compiler is `aarch64-linux-android33-clang++`. The module is linked 
 
 ## Releases
 
-The initial public release preserves the previously installed nav.5 archive and its checksum. Rebuilding on another machine/compiler can change the module build ID, binary and archive hashes. CI artifacts are fresh builds, not claims of byte-identical historical output or device testing.
+The initial public release is a clean CI build of the exported nav.5 source, with source-path normalization so assertion messages do not embed the development machine’s home directory. The historical local archive is kept privately. Rebuilding on another machine/compiler can change the module build ID, binary and archive hashes. The clean build is not a claim of fresh hardware testing; see the recorded validation.
 
 Do not put saves, ROMs, decrypted resource caches, private keys or device-control scripts in this repository. The CI workflow has read-only repository permissions and no signing secret.

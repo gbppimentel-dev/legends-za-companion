@@ -20,7 +20,8 @@ def run(args):
 
 
 def flags():
-    return ['-std=c++20', '-O2', *['-I' + str(p) for p in INCLUDES]]
+    return ['-std=c++20', '-O2', '-ffile-prefix-map=' + str(ROOT) + '=.',
+            *['-I' + str(p) for p in INCLUDES]]
 
 
 def host_tests():
@@ -70,6 +71,8 @@ def android_build(ndk):
              for p in (ROOT / 'package').rglob('*') if p.is_file()}
     module_path = f'dualscreen/modules/android-arm64-v8a/{TITLE}.so'
     files[module_path] = module.read_bytes()
+    if b'/Users/' in files[module_path] or str(ROOT).encode() in files[module_path]:
+        raise SystemExit('Build contains an unnormalized local source path.')
     digest = hashlib.sha256(files[module_path]).hexdigest()
     for name in ('package.json', 'dualscreen/manifest.json'):
         document = json.loads(files[name])

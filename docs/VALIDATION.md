@@ -10,7 +10,9 @@ The companion was installed on AYN Thor through Peanuts Native 0.1.10. The curre
 - nav.5 changed the follow target to the last highlighted wrapped row. Its installation was confirmed successful after waiting for the game-stop acknowledgement. A fresh on-device visual check of that final scrolling refinement was not completed in the recorded session.
 - No story objectives were completed for these UI checks. Reading the quest metadata and save fixture did not change the save.
 
-The nav.5 package's original SHA-256 is `ae61d29de713b1d5858315bea948e664375419a997b35d957417738e43911c19`; its module SHA-256 is `4df9078e2e40c18e5ec112dd7fda00a5589e94440ce15e9ab8f2cf68d46968c3`.
+The privately retained local nav.5 archive's SHA-256 is `ae61d29de713b1d5858315bea948e664375419a997b35d957417738e43911c19`; its module SHA-256 is `4df9078e2e40c18e5ec112dd7fda00a5589e94440ce15e9ab8f2cf68d46968c3`.
+
+The public download is rebuilt from the same exported source in CI with normalized source paths. Its new hash is supplied in the release checksum; it is not the historical binary above, and was not newly tested on Thor. Static package assets and input mappings are retained.
 
 ## Publication checks
 

@@ -46,7 +46,7 @@ python3 build.py --ndk /path/to/android-ndk-r28c
 
 Host tests need Python 3.10+ and a C++20 compiler. Android builds use NDK r28c, target Android API 33/ARM64 and support 16 KB page alignment. Set `ANDROID_NDK_HOME` instead of passing `--ndk` if preferred. No game dump, save, signing key, account or sibling checkout is needed to build or run host tests. [Build instructions](docs/BUILDING.md)
 
-CI runs host checks and builds an Android package. The release download preserves the installed local candidate; compiler/build differences can produce different binary hashes in a fresh build.
+CI runs host checks and builds an Android package. The release is built from this source in CI with local source paths normalized. Device observations were recorded with the local nav.5 development line; the clean publication build has not been newly hardware-tested.
 
 ## Credits & License
 
