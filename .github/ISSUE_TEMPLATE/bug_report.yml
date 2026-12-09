@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a companion layout, data or control issue.
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Game, Peanuts Native and companion versions
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the page, action and expected behavior. Do not attach saves, game files, keys or private account data.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version

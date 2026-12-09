@@ -1,0 +1,76 @@
+{
+  "mission": "msg_mainquest_title_3_1",
+  "saved_work": 60,
+  "current_goal": "msg_mainquest_purpose_3_1_40",
+  "current_text": "Complete three side missions, using the icons on your map as your guide.",
+  "stages": [
+    {
+      "work": 10,
+      "goal": "msg_mainquest_purpose_3_1_10"
+    },
+    {
+      "work": 20,
+      "goal": "msg_mainquest_purpose_3_1_12"
+    },
+    {
+      "work": 21,
+      "goal": "msg_mainquest_purpose_3_1_14"
+    },
+    {
+      "work": 22,
+      "goal": "msg_mainquest_purpose_3_1_16"
+    },
+    {
+      "work": 23,
+      "goal": "msg_mainquest_purpose_3_1_20"
+    },
+    {
+      "work": 24,
+      "goal": "msg_mainquest_purpose_3_1_20"
+    },
+    {
+      "work": 25,
+      "goal": "msg_mainquest_purpose_3_1_20"
+    },
+    {
+      "work": 26,
+      "goal": "msg_mainquest_purpose_3_1_22"
+    },
+    {
+      "work": 30,
+      "goal": "msg_mainquest_purpose_3_1_24"
+    },
+    {
+      "work": 35,
+      "goal": "msg_mainquest_purpose_3_1_30"
+    },
+    {
+      "work": 40,
+      "goal": "msg_mainquest_purpose_3_1_30"
+    },
+    {
+      "work": 45,
+      "goal": "msg_mainquest_purpose_3_1_30"
+    },
+    {
+      "work": 50,
+      "goal": "msg_mainquest_purpose_3_1_30"
+    },
+    {
+      "work": 60,
+      "goal": "msg_mainquest_purpose_3_1_40"
+    },
+    {
+      "work": 70,
+      "goal": "msg_mainquest_purpose_3_1_50"
+    },
+    {
+      "work": 80,
+      "goal": "msg_mainquest_purpose_3_1_60"
+    },
+    {
+      "work": 255,
+      "goal": ""
+    }
+  ]
+}

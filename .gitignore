@@ -1,0 +1,10 @@
+build/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.keys
+*.keystore
+*.jks

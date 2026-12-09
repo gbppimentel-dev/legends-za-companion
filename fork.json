@@ -1,0 +1,23 @@
+{
+  "name": "Legends Z-A Companion",
+  "version": "1.1.4-nav.5",
+  "channel": "device-tested-preview",
+  "base": {
+    "repository": "https://github.com/igawa6/eden-duo-companions",
+    "source_commit": "206bd6beae8880c0be339d6e0142b20f06a82175",
+    "package_version": "1.1.0",
+    "license": "GPL-3.0-or-later"
+  },
+  "delivery": {
+    "kind": "dsmod",
+    "asset": "0100F43008C44000-PokemonLegendsZA-1.1.4-nav.5-android.dsmod.zip",
+    "standaloneApk": false
+  },
+  "compatibility": {
+    "game": "Pok\u00e9mon Legends: Z-A 2.0.2",
+    "title_id": "0100F43008C44000",
+    "host": "Peanuts Native 0.1.10",
+    "device": "AYN Thor / Android 13",
+    "min_runtime": 25
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "type": "dual-screen-mod",
+ "title_id": "0100F43008C44000",
+ "name": "Pokemon Legends Z-A dual screen — CRT UI",
+ "version": "1.1.4-nav.5",
+ "min_runtime": 25,
+ "requires_module": true,
+ "module": {
+  "abi": 1,
+  "build_ids": [
+   "B1F12FD919EAE86AB8A978317677E64BCE443D1F000000000000000000000000"
+  ],
+  "libraries": {
+   "android-arm64-v8a": {
+    "path": "modules/android-arm64-v8a/0100F43008C44000.so",
+    "sha256": "4df9078e2e40c18e5ec112dd7fda00a5589e94440ce15e9ab8f2cf68d46968c3"
+   }
+  }
+ }
+}

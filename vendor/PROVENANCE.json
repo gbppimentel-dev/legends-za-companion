@@ -1,0 +1,28 @@
+{
+  "upstream_companion_commit": "206bd6beae8880c0be339d6e0142b20f06a82175",
+  "source_snapshots": [
+    "Eden DSMod ABI headers from the existing local Wild Companion vendor snapshot",
+    "Portable ooz from the upstream companion source snapshot",
+    "BC decoder from the existing local Peanuts Native source snapshot"
+  ],
+  "sha256": {
+    "vendor/bc_decoder/LICENSE.Apache-2.0": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "vendor/bc_decoder/LICENSE.MPL-2.0": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+    "vendor/bc_decoder/PEANUTS-NOTICE.txt": "60bd43a36da5c41a946db7091deb10c4cb405a4955169ec1bf89008f0c436f2a",
+    "vendor/bc_decoder/bc_decoder.cpp": "a818a7a32f032fb4872fec53a91bfba2dc14a6b27e6c462f6f3f008e470c90ee",
+    "vendor/bc_decoder/bc_decoder.h": "23c420b16c5ebcacaaf60e823add35ef7cd294cc47253e4fb4d5ac09818ee88d",
+    "vendor/eden/core/mods/dsmod_module_abi.h": "b3cd2c4ca1e0e5d4db76bd121f01d5725c6321dda3bae5dc12504c41523647eb",
+    "vendor/eden/core/mods/dsmod_module_extensions.h": "aef49dfdfe5728027a7c6d8a6dd4d7580e002253c6a5e5b4f86764b68058104e",
+    "vendor/eden/core/mods/modules/dsmod_module_sdk.h": "be95028a08f992e6473b3e18e13c93d90aa8ade7d843cc93b1e91e38182ce1bd",
+    "vendor/third_party/ooz/COPYING": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "vendor/third_party/ooz/README.md": "1b97951182935e56cbd8a3a08d9c2402110b9e410044d04e5ee36eeb88d83877",
+    "vendor/third_party/ooz/bitknit.cpp": "6e448d52fe485032e8b7aaf3efff2f0efd6394c776d0c6b14f91d2e1d286ed73",
+    "vendor/third_party/ooz/kraken.cpp": "a60104cc39a61821c6e1fbb620ea60c7729fd83f8728697457b00edfb69430de",
+    "vendor/third_party/ooz/lzna.cpp": "8fc3fa71d814918f4a286d076c38a155ae8d93375281d796e2feba8ab866c712",
+    "vendor/third_party/ooz/ooz.h": "a4f1353988471c7272f8da85d4efef7192ea909980a0e1138074d775bcc0d9c0",
+    "vendor/third_party/ooz/ooz_simd.h": "b4e795199612c9842f65f11dc8c9c455d93ca6df82ea5ed505315c85a0a34d79",
+    "vendor/third_party/ooz/oozlib.cpp": "6c7bd5e7ebdbe29f61b0fe54ab40975574eae80c18fb45605a5ed9f1b6fb676f",
+    "vendor/third_party/ooz/stdafx.h": "18d68159a25f04353da39d15e8522d6338524c120b938eb15b8d105484ca9582",
+    "vendor/third_party/stb_truetype.h": "ecd30b05e0dd4fea3a13c26810dd9e1992dc379049482c393d5a19e6b5090aab"
+  }
+}
