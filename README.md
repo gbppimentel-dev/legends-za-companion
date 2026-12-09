@@ -64,3 +64,7 @@ Pokémon names, characters, game art, text and fonts belong to their respective 
 | [tests/](tests/) | Navigation, living-dex, layout and publication checks |
 | [docs/](docs/) | Setup, architecture, compatibility and validation |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
+
+## AI-Assisted Development
+
+I use AI agents and coding assistants to help build, debug, and document parts of this project. My workflow includes setting requirements, providing context and prompts, reviewing changes, and iterating on the results. Existing upstream and third-party credits still apply.
